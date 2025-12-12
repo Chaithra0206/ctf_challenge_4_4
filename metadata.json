@@ -1,0 +1,4 @@
+{
+  "name": "Frequency Decoder",
+  "description": "An audio wave visualizer UI that conceals a hidden data payload within the signal amplitude."
+}
