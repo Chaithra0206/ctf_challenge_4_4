@@ -1,35 +1,31 @@
-# ctf_challenge_4_4
+# CTF Challenge 4.4
 
-Hint
+## 🔍 Hint
 
-Not all waves speak; only the silent pulses carry the secret.
+> Not all waves speak; only the silent pulses carry the secret.
 
+---
 
-🚀 How to Run Locally
-Prerequisites
+## 🚀 How to Run Locally
 
-Node.js (v18 or higher)
+### Prerequisites
+- **Node.js** (v18 or higher)  
+- **npm** (or yarn / pnpm)
 
-npm (or yarn / pnpm)
+### Setup Instructions
+1. **Clone the repository**
 
-Setup Instructions
+  git clone https://github.com/Chaithra0206/ctf_challenge_4_4.git
 
-Clone the repository:
+  cd ctf_challenge_4_1
+  
+2.Install dependencies
+  
+  npm install
+  
+3. Run the development server
+  npm run dev
 
-git clone https://github.com/Chaithra0206/ctf_challenge_4_4.git
-cd ctf_challenge_4_1
+4.Open your browser and visit:
 
-
-Install dependencies:
-
-npm install
-
-
-Run the development server:
-
-npm run dev
-
-
-Open your browser and visit:
-
-http://localhost:5173
+  http://localhost:5173
